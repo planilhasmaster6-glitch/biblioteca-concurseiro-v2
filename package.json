@@ -1,0 +1,38 @@
+{
+  "name": "biblioteca-concurseiro-v2",
+  "version": "2.0.0",
+  "description": "A ferramenta mais completa para estudantes de concursos públicos no Brasil",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.3.9",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  },
+  "keywords": [
+    "concursos",
+    "concursos-publicos",
+    "estudos",
+    "brasil",
+    "react",
+    "biblioteca",
+    "educacao"
+  ],
+  "author": "Biblioteca do Concurseiro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/biblioteca-concurseiro-v2.git"
+  }
+}
